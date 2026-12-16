@@ -11,7 +11,7 @@
     "ios": {
       "supportsTablet": true,
       "bundleIdentifier": "com.fitforbaby.app",
-      "associatedDomains": ["applinks:fitforbaby.site"]
+      "associatedDomains": ["applinks:fitforbaby.cv"]
     },
     "android": {
       "adaptiveIcon": {
@@ -32,7 +32,7 @@
             },
             {
               "scheme": "https",
-              "host": "fitforbaby.site"
+              "host": "fitforbaby.cv"
             }
           ],
           "category": ["BROWSABLE", "DEFAULT"]

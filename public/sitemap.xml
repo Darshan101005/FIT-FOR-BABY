@@ -1,57 +1,57 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
-    <loc>https://fitforbaby.site/</loc>
+    <loc>https://fitforbaby.cv/</loc>
     <changefreq>daily</changefreq>
     <priority>1.0</priority>
   </url>
   <url>
-    <loc>https://fitforbaby.site/features</loc>
+    <loc>https://fitforbaby.cv/features</loc>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://fitforbaby.site/our-mission</loc>
+    <loc>https://fitforbaby.cv/our-mission</loc>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://fitforbaby.site/contact-us</loc>
+    <loc>https://fitforbaby.cv/contact-us</loc>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://fitforbaby.site/faqs</loc>
+    <loc>https://fitforbaby.cv/faqs</loc>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://fitforbaby.site/help-center</loc>
+    <loc>https://fitforbaby.cv/help-center</loc>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://fitforbaby.site/privacy-policy</loc>
+    <loc>https://fitforbaby.cv/privacy-policy</loc>
     <changefreq>yearly</changefreq>
     <priority>0.3</priority>
   </url>
   <url>
-    <loc>https://fitforbaby.site/terms-of-service</loc>
+    <loc>https://fitforbaby.cv/terms-of-service</loc>
     <changefreq>yearly</changefreq>
     <priority>0.3</priority>
   </url>
   <url>
-    <loc>https://fitforbaby.site/cookie-policy</loc>
+    <loc>https://fitforbaby.cv/cookie-policy</loc>
     <changefreq>yearly</changefreq>
     <priority>0.3</priority>
   </url>
   <url>
-    <loc>https://fitforbaby.site/login</loc>
+    <loc>https://fitforbaby.cv/login</loc>
     <changefreq>monthly</changefreq>
     <priority>0.5</priority>
   </url>
   <url>
-    <loc>https://fitforbaby.site/get-started</loc>
+    <loc>https://fitforbaby.cv/get-started</loc>
     <changefreq>monthly</changefreq>
     <priority>0.5</priority>
   </url>

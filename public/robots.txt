@@ -5,4 +5,4 @@ Disallow: /user/
 Disallow: /questionnaire/
 Disallow: /reset-password
 
-Sitemap: https://fitforbaby.site/sitemap.xml
+Sitemap: https://fitforbaby.cv/sitemap.xml

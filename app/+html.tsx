@@ -31,23 +31,23 @@ export default function Root({ children }: PropsWithChildren) {
                 <meta name="language" content="English, Tamil" />
                 <meta name="revisit-after" content="3 days" />
                 <meta name="rating" content="general" />
-                <link rel="canonical" href="https://fitforbaby.site" />
+                <link rel="canonical" href="https://fitforbaby.cv" />
 
                 {/* Open Graph / Facebook */}
                 <meta property="og:type" content="website" />
-                <meta property="og:url" content="https://fitforbaby.site/" />
+                <meta property="og:url" content="https://fitforbaby.cv/" />
                 <meta property="og:title" content="Fit For Baby | FitForBaby - Pregnancy Wellness App" />
                 <meta property="og:description" content="Fit For Baby - Your comprehensive pregnancy wellness app. Track health, diet, exercise & fertility. Download the fit for baby app today!" />
-                <meta property="og:image" content="https://fitforbaby.site/assets/images/withbg.png" />
+                <meta property="og:image" content="https://fitforbaby.cv/assets/images/withbg.png" />
                 <meta property="og:site_name" content="Fit For Baby" />
                 <meta property="og:locale" content="en_IN" />
 
                 {/* Twitter */}
                 <meta property="twitter:card" content="summary_large_image" />
-                <meta property="twitter:url" content="https://fitforbaby.site/" />
+                <meta property="twitter:url" content="https://fitforbaby.cv/" />
                 <meta property="twitter:title" content="Fit For Baby | FitForBaby - Pregnancy Wellness App" />
                 <meta property="twitter:description" content="Fit For Baby - Your comprehensive pregnancy wellness app. Track health, diet, exercise & fertility." />
-                <meta property="twitter:image" content="https://fitforbaby.site/assets/images/withbg.png" />
+                <meta property="twitter:image" content="https://fitforbaby.cv/assets/images/withbg.png" />
 
                 {/* Structured Data (JSON-LD) for SEO Enhancements */}
                 <script
@@ -63,12 +63,12 @@ export default function Root({ children }: PropsWithChildren) {
                             "author": {
                                 "@type": "Organization",
                                 "name": "Sri Ramachandra Faculty of Nursing",
-                                "url": "https://fitforbaby.site"
+                                "url": "https://fitforbaby.cv"
                             },
                             "description": "Fit For Baby is a comprehensive pregnancy wellness app. Track your health, diet, exercise, fertility, and stay fit during your pregnancy journey. Developed by Sri Ramachandra Faculty of Nursing.",
-                            "url": "https://fitforbaby.site",
-                            "downloadUrl": "https://fitforbaby.site",
-                            "screenshot": "https://fitforbaby.site/assets/images/withbg.png",
+                            "url": "https://fitforbaby.cv",
+                            "downloadUrl": "https://fitforbaby.cv",
+                            "screenshot": "https://fitforbaby.cv/assets/images/withbg.png",
                             "softwareVersion": "1.0.0",
                             "offers": {
                                 "@type": "Offer",

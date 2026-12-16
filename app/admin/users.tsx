@@ -22,7 +22,7 @@ import {
 } from 'react-native';
 
 const isWeb = Platform.OS === 'web';
-const APP_BASE_URL = 'https://fitforbaby.site';
+const APP_BASE_URL = 'https://fitforbaby.cv';
 
 // Fit for Baby Color Palette
 const COLORS = {
@@ -2878,10 +2878,10 @@ export default function AdminUsersScreen() {
                     <Text style={styles.inputLabel}>Email</Text>
                     <TouchableOpacity
                       style={styles.emailSuggestionBtn}
-                      onPress={() => setEnrollForm({ ...enrollForm, femaleEmail: `${enrollForm.coupleId}_F@fitforbaby.site` })}
+                      onPress={() => setEnrollForm({ ...enrollForm, femaleEmail: `${enrollForm.coupleId}_F@fitforbaby.cv` })}
                     >
                       <Ionicons name="sparkles-outline" size={14} color={COLORS.primary} />
-                      <Text style={styles.emailSuggestionText}>Use {enrollForm.coupleId}_F@fitforbaby.site</Text>
+                      <Text style={styles.emailSuggestionText}>Use {enrollForm.coupleId}_F@fitforbaby.cv</Text>
                     </TouchableOpacity>
                     <TextInput
                       style={styles.input}
@@ -2950,10 +2950,10 @@ export default function AdminUsersScreen() {
                     <Text style={styles.inputLabel}>Email</Text>
                     <TouchableOpacity
                       style={styles.emailSuggestionBtn}
-                      onPress={() => setEnrollForm({ ...enrollForm, maleEmail: `${enrollForm.coupleId}_M@fitforbaby.site` })}
+                      onPress={() => setEnrollForm({ ...enrollForm, maleEmail: `${enrollForm.coupleId}_M@fitforbaby.cv` })}
                     >
                       <Ionicons name="sparkles-outline" size={14} color={COLORS.primary} />
-                      <Text style={styles.emailSuggestionText}>Use {enrollForm.coupleId}_M@fitforbaby.site</Text>
+                      <Text style={styles.emailSuggestionText}>Use {enrollForm.coupleId}_M@fitforbaby.cv</Text>
                     </TouchableOpacity>
                     <TextInput
                       style={styles.input}
